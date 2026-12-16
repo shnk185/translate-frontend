@@ -1,6 +1,6 @@
 export type WordItem = { chunk: string; meaning: string; id: number; known: boolean}
 export type TranslateResult = { id: number; translation: string; words: WordItem[] }
-export type TranslateRequest = { query: string; source_lang: string; dest_lang: string; preset: number }
+export type TranslateRequest = { query: string; source_lang: string; dest_lang: string; preset: number | null }
 export type ChunkStatus = { id: number; status: boolean }
 export type Preset = { id: number; name: string }
 
